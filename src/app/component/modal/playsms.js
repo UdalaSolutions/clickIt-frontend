@@ -67,8 +67,8 @@ const PlaysmsModal = ({ closeModal }) => {
 
 					{/* USSD */}
 					<div className='flex flex-col items-center gap-2 text-center'>
-						<p className='text-[#666666] text-sm leading-none'>Dial</p>
-						<p className='text-[#1a1a1a] font-bold xs:text-xl text-2xl md:text-4xl leading-none'>
+						<p className='text-[#666666] text-base leading-none'>Dial</p>
+						<p className='text-[#1a1a1a] font-extrabold xs:text-3xl text-4xl md:text-5xl leading-none tracking-wide'>
 							*20067#
 						</p>
 					</div>
@@ -90,10 +90,6 @@ const PlaysmsModal = ({ closeModal }) => {
 					{/* Pricing Options */}
 					<div className='w-full bg-white rounded-2xl p-4 sm:p-6 text-left space-y-2 shadow-md'>
 						<div className='text-[#1a1a1a]'>
-							<span className='font-bold'>CIOD - </span>
-							<span className='font-normal'>₦50 one-time</span>
-						</div>
-						<div className='text-[#1a1a1a]'>
 							<span className='font-bold'>CID - </span>
 							<span className='font-normal'>₦150/day</span>
 						</div>
@@ -104,6 +100,10 @@ const PlaysmsModal = ({ closeModal }) => {
 						<div className='text-[#1a1a1a]'>
 							<span className='font-bold'>CIM - </span>
 							<span className='font-normal'>₦500/month</span>
+						</div>
+						<div className='text-[#1a1a1a]'>
+							<span className='font-bold'>CIOD - </span>
+							<span className='font-normal'>₦50 one-time</span>
 						</div>
 					</div>
 
