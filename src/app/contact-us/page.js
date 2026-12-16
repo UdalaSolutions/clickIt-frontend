@@ -60,9 +60,9 @@ const ContactUsPage = () => {
 			<section className='w-full max-w-6xl grid grid-cols-1 lg:grid-cols-2 gap-10 items-start'>
 				{/* Left column - copy & contact methods */}
 				<div className='px-2 lg:px-0'>
-					<h2 className='text-[24px] sm:text-[32px] font-bold text-[#0B132A] mb-4 max-w-sm'>
+					<h1 className='text-[24px] sm:text-[32px] font-bold text-[#0B132A] mb-4 max-w-sm'>
 						Get in touch with our support team
-					</h2>
+					</h1>
 
 					<p className='text-sm text-[#3D3D3D] max-w-md mb-8'>
 						Have questions about your entry, winnings, or how the draw works?

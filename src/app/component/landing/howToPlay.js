@@ -23,10 +23,10 @@ const HowToPlay = () => {
 							key={step.id}
 							className={`group flex flex-col bg-white rounded-xl p-4 text-left border-2 transition-all duration-300 ease-in-out ${step.borderColor}`}
 							aria-labelledby={`howto-step-${step.id}`}>
-							<h1
+							<span
 								className={`${step.textColor} font-semibold text-6 leading-8 sm:text-[32px] sm:leading-12 transition-all duration-300 ease-in-out`}>
 								{step.id}
-							</h1>
+							</span>
 
 							<h3
 								id={`howto-step-${step.id}`}

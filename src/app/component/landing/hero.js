@@ -15,7 +15,7 @@ const Hero = () => {
 				<div className='py-2 px-4 flex items-center gap-2 border border-primaryYellow text-[#ef9206] rounded-full text-xs sm:text-sm max-w-max bg-white/70 backdrop-blur-sm'>
 					<Image
 						src='/icon/star.svg'
-						alt='rocket icon'
+						alt=''
 						width={20}
 						height={20}
 						className='w-5 h-5'
@@ -61,7 +61,7 @@ const Hero = () => {
 			<div className='relative w-[340px] h-[240px] sm:w-[460px] sm:h-[340px] md:w-[600px] md:h-[500px] mt-10 md:mt-14'>
 				<Image
 					src='/hero-image.svg'
-					alt='Hero Image'
+					alt='Excited Click It winner holding a phone that says You Won'
 					fill
 					priority
 					sizes='(max-width: 640px) 340px, (max-width: 800px) 460px, 600px'
@@ -72,7 +72,7 @@ const Hero = () => {
 			<div className='absolute bottom-0 left-0 w-full -z-10 pointer-events-none'>
 				<Image
 					src='/background-star.svg'
-					alt='Hero background'
+					alt=''
 					width={2000}
 					height={800}
 					className='w-full sm:h-auto opacity-90 h-[350px] md:h-full'

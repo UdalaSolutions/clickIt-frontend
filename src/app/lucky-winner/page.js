@@ -12,7 +12,7 @@ const LuckyWinnersPage = () => {
 	return (
 		<section className='bg-white py-14 px-3 flex items-center justify-center flex-col mt-18 sm:mt-20'>
 			<div className='text-center'>
-				<h2 className='font-bold text-3xl md:text-4xl'>Our lucky winners</h2>
+				<h1 className='font-bold text-3xl md:text-4xl'>Our lucky winners</h1>
 			</div>
 
 			<div className='mt-10 w-full max-w-7xl px-4'>

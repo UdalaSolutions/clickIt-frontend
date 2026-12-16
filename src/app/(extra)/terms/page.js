@@ -1,5 +1,12 @@
 import { termsSections } from '../../utils/utils';
 
+export const metadata = {
+	title: 'Terms of service',
+	description:
+		'The rules, eligibility and fair-play terms for taking part in Click It raffle draws.',
+	alternates: { canonical: '/terms' },
+};
+
 const TermsPage = () => {
 	return (
 		<div className='min-h-screen  px-6'>

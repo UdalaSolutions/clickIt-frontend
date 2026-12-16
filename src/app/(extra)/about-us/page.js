@@ -2,6 +2,13 @@ import Image from 'next/image';
 import { Icon } from '@iconify/react';
 import { partners, cards } from '../../utils/utils';
 
+export const metadata = {
+	title: 'About us',
+	description:
+		'Learn about Click It, the airtime raffle that turns your top-up into a chance to win cash prizes in transparent weekly and monthly draws.',
+	alternates: { canonical: '/about-us' },
+};
+
 export default function AboutPage() {
 	return (
 		<section className='flex flex-col items-center'>

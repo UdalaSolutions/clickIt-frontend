@@ -12,22 +12,21 @@ const faqsData = [
 	{
 		question: 'How is the winner selected?',
 		answer:
-			'Winners are selected through a random and transparent draw process that is verified by independent auditors.',
+			'Winners are selected at random from all eligible entries in each weekly and monthly draw.',
 	},
 	{
 		question: 'Which network can play the draw?',
-		answer:
-			'All major networks are supported including MTN, Airtel, Glo, and 9mobile.',
+		answer: 'You can play on MTN, Airtel and Glo.',
 	},
 	{
 		question: 'Is the draw random and fair?',
 		answer:
-			'Yes, our draw process is completely random and fair, audited by third-party organizations to ensure transparency.',
+			'Yes. Every eligible entry has an equal chance of winning, and winners are published on our Winners page after each draw.',
 	},
 	{
-		question: 'How will I know if I’ve won?',
+		question: 'How do I play?',
 		answer:
-			'Yes, our draw process is completely random and fair, audited by third-party organizations to ensure transparency.',
+			'Dial *20067# or text a keyword (CID, CIW, CIM or CIOD) to 20067 to subscribe. Once confirmed, you are automatically entered into the next eligible draw.',
 	},
 ];
 

@@ -1,5 +1,12 @@
 import { sections } from '../../utils/utils';
 
+export const metadata = {
+	title: 'Privacy policy',
+	description:
+		'How Click It collects, uses and protects your personal information when you play our airtime raffle.',
+	alternates: { canonical: '/privacy' },
+};
+
 export default function PrivacyPolicyPage() {
 	return (
 		<div className='min-h-screen  px-6'>

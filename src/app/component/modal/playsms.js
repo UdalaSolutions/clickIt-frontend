@@ -61,9 +61,9 @@ const PlaysmsModal = ({ closeModal }) => {
 				{/* Content */}
 				<div className='relative z-10 flex flex-col gap-5 items-center text-center p-6 md:p-8 lg:px-10'>
 					{/* Title */}
-					<h1 className='text-[#1a1a1a] font-bold xs:text-xl text-2xl md:text-[32px] md:leading-12'>
+					<h2 className='text-[#1a1a1a] font-bold xs:text-xl text-2xl md:text-[32px] md:leading-12'>
 						Play via SMS
-					</h1>
+					</h2>
 
 					{/* USSD */}
 					<div className='flex flex-col items-center gap-2 text-center'>
