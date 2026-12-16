@@ -255,14 +255,14 @@ export const winners = [
 	{
 		id: 1,
 		videoId: 'V2nXjz2aQPM',
-		phone: '+234 813 **** 590',
+		phone: '+234 813 086 ****',
 		date: 'Dec 11, 2026',
 		amount: '₦500,000',
 	},
 	{
 		id: 2,
 		videoId: 'uOGNWdDpAfc',
-		phone: '+234 704 **** 860',
+		phone: '+234 704 448 ****',
 		date: 'Dec 11, 2026',
 		amount: '₦500,000',
 	},
