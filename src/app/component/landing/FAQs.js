@@ -7,7 +7,7 @@ const faqsData = [
 	{
 		question: "How will I know if I've won?",
 		answer:
-			"Winners will be notified via SMS and email. You can also check the winner's list on our website after each draw.",
+			"Winners will be notified via SMS. You can also check the winner's list on our website after each draw.",
 	},
 	{
 		question: 'How is the winner selected?',
